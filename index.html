@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I'm Sorry Baby ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      color: #fff;
+      text-align: center;
+    }
+    .card {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(12px);
+      padding: 40px;
+      border-radius: 20px;
+      max-width: 520px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+      animation: fadeIn 1.5s ease;
+    }
+    img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid rgba(255,255,255,0.6);
+      margin-bottom: 15px;
+    }
+    .heart { font-size: 38px; animation: beat 1s infinite alternate; display:inline-block; margin:12px 0; }
+    @keyframes beat { from{transform:scale(1);} to{transform:scale(1.2);} }
+    @keyframes fadeIn { from{opacity:0; transform:translateY(20px);} to{opacity:1; transform:translateY(0);} }
+    button {
+      margin: 10px;
+      padding: 12px 22px;
+      border: none;
+      border-radius: 25px;
+      background: #FFFC00;
+      color: #000;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+    }
+    button:hover { transform: scale(1.07); }
+  </style>
+</head>
+<body>
+
+  <!-- Put your song file as music.mp3 in same folder -->
+  <audio autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="card">
+
+    <!-- Put her photo as photo.jpg in same folder -->
+    <img src="photo.jpg" alt="Bani">
+
+    <h1>I'm Really Sorry, Baby 💔</h1>
+    <div class="heart">❤️</div>
+
+    <p>
+      Bani, I know I wasn’t there to talk to you when you needed me.
+      Please believe me baby, it wasn’t because I didn’t want to.
+      At that time I didn’t have any device with me and I couldn’t connect.
+    </p>
+
+    <p>
+      I missed you, felt bad, and kept thinking about you.
+      You are very special to me baby… I love you so much ❤️
+      I’m truly sorry. Please forgive me.
+    </p>
+
+    <button onclick="openSnap()">Open Baby's Snapchat 👻</button>
+
+  </div>
+
+  <script>
+    function openSnap(){
+      // 👉 Replace banikumari9870 with her Snapchat username
+      var username = "username_here";
+      window.location.href = "https://www.snapchat.com/add/" + username;
+    }
+  </script>
+
+</body>
+</html>
